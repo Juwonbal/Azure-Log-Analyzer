@@ -1,0 +1,39 @@
+Time,User,IP,Threat Type,Details
+2024-05-01T12:00:00,attacker@example.com,from,High-Risk Login,attacker@example.com failed from 45.33.6.227 (Russia)
+2024-05-01T12:00:00,admin@coretek.com,from,High-Risk Login,admin@coretek.com failed from 192.168.1.1 (Russia)
+2024-05-01T12:00:00,user@legit.com,from,High-Risk Login,user@legit.com failed from 10.0.0.1 (China)
+2024-05-01T12:00:00,user@legit.com,from,High-Risk Login,user@legit.com failed from 103.4.5.666 (Russia)
+2024-05-01T12:00:00,user@legit.com,from,High-Risk Login,user@legit.com failed from 45.33.6.227 (Russia)
+2024-05-01T12:00:00,hacker@test.com,from,High-Risk Login,hacker@test.com failed from 103.4.5.666 (Russia)
+2024-05-01T12:00:00,hacker@test.com,from,High-Risk Login,hacker@test.com failed from 45.33.6.227 (Russia)
+2024-05-01T12:00:00,admin@coretek.com,from,High-Risk Login,admin@coretek.com failed from 103.4.5.666 (China)
+2024-05-01T12:00:00,admin@coretek.com,from,High-Risk Login,admin@coretek.com failed from 192.168.1.1 (China)
+2024-05-01T12:00:00,attacker@example.com,from,High-Risk Login,attacker@example.com failed from 103.4.5.666 (China)
+2024-05-01T12:00:00,admin@coretek.com,from,High-Risk Login,admin@coretek.com failed from 10.0.0.1 (China)
+2024-05-01T12:00:00,admin@coretek.com,from,High-Risk Login,admin@coretek.com failed from 103.4.5.666 (Russia)
+2024-05-01T12:00:00,hacker@test.com,from,High-Risk Login,hacker@test.com failed from 103.4.5.666 (Russia)
+2024-05-01T12:00:00,user@legit.com,from,High-Risk Login,user@legit.com failed from 10.0.0.1 (Russia)
+2024-05-01T12:00:00,admin@coretek.com,from,High-Risk Login,admin@coretek.com failed from 10.0.0.1 (Russia)
+2024-05-01T12:00:00,hacker@test.com,from,High-Risk Login,hacker@test.com failed from 45.33.6.227 (China)
+2024-05-01T12:00:00,hacker@test.com,from,High-Risk Login,hacker@test.com failed from 45.33.6.227 (China)
+2024-05-01T12:00:00,user@legit.com,from,High-Risk Login,user@legit.com failed from 192.168.1.1 (Russia)
+2024-05-01T12:00:00,attacker@example.com,from,High-Risk Login,attacker@example.com failed from 45.33.6.227 (China)
+2024-05-01T12:00:00,hacker@test.com,from,High-Risk Login,hacker@test.com failed from 45.33.6.227 (China)
+2024-05-01T12:00:00,admin@coretek.com,from,High-Risk Login,admin@coretek.com failed from 103.4.5.666 (China)
+2024-05-01T12:00:00,attacker@example.com,from,High-Risk Login,attacker@example.com failed from 192.168.1.1 (China)
+2024-05-01T12:00:00,admin@coretek.com,from,High-Risk Login,admin@coretek.com failed from 45.33.6.227 (Russia)
+2024-05-01T12:00:00,user@legit.com,from,High-Risk Login,user@legit.com failed from 103.4.5.666 (China)
+2024-05-01T12:00:00,attacker@example.com,from,High-Risk Login,attacker@example.com failed from 10.0.0.1 (Russia)
+2024-05-01T12:00:00,admin@coretek.com,from,High-Risk Login,admin@coretek.com failed from 45.33.6.227 (Russia)
+2024-05-01T12:00:00,attacker@example.com,from,High-Risk Login,attacker@example.com failed from 192.168.1.1 (China)
+2024-05-01T12:00:00,admin@coretek.com,from,High-Risk Login,admin@coretek.com failed from 45.33.6.227 (Russia)
+2024-05-01T12:00:00,admin@coretek.com,from,High-Risk Login,admin@coretek.com failed from 103.4.5.666 (China)
+2024-05-01T12:00:00,user@legit.com,from,High-Risk Login,user@legit.com failed from 192.168.1.1 (China)
+2024-05-01T12:00:00,User,N/A,Impossible Travel,User admin@coretek.com logged in from China, USA, Russia, Michigan, Germany
+2024-05-01T12:00:00,User,N/A,Impossible Travel,User attacker@example.com logged in from China, USA, Russia, Michigan, Germany
+2024-05-01T12:00:00,User,N/A,Impossible Travel,User user@legit.com logged in from China, USA, Russia, Michigan, Germany
+2024-05-01T12:00:00,User,N/A,Impossible Travel,User hacker@test.com logged in from China, USA, Russia, Michigan, Germany
+2024-05-01T12:00:00,N/A,failed,Brute-Force Attempt,18 failed logins from 45.33.6.227
+2024-05-01T12:00:00,N/A,failed,Brute-Force Attempt,23 failed logins from 192.168.1.1
+2024-05-01T12:00:00,N/A,failed,Brute-Force Attempt,19 failed logins from 10.0.0.1
+2024-05-01T12:00:00,N/A,failed,Brute-Force Attempt,17 failed logins from 103.4.5.666
